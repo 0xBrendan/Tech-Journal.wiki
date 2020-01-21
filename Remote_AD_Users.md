@@ -1,0 +1,3 @@
+When we spun up the minimal windows server install, instead of managing users and dns entries directly through the commandline, we instead opted to do so through the GUI via proxy (mgmt-server). This is likely the faster and more familiar solution for our use case, but given no server GUI in any instance, how would one manage user accounts?
+
+It appears that this can be done simply with the NET command and its sub commands (user, group, accounts, computer) just like on a regular workstation.
