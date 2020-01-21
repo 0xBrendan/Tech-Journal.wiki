@@ -4,11 +4,11 @@ Once the DNS server role has been enabled, it seems that the command "dnscmd" ca
 
 dnscmd ServerName /RecordAdd ZoneName ComputerName TTL A IPAddress /f
 
-ServerName - DNS server that will be managed
-ZoneName - Zone in which the record will be stored
-ComputerName - Name of the system to be associated with the given IP address
-TTL - Specifies the Time to Live for the resource record. Default value is 10 seconds
-A - Record type being created (A, AAAA, PTR, etc.)
-IPAddress - The IP Address of the host 
-/f Executes the command without asking for confirmation.
+* ServerName - DNS server that will be managed
+* ZoneName - Zone in which the record will be stored
+* ComputerName - Name of the system to be associated with the given IP address
+* TTL - Specifies the Time to Live for the resource record. Default value is 10 seconds
+* A - Record type being created (A, AAAA, PTR, etc.)
+* IPAddress - The IP Address of the host 
+* /f Executes the command without asking for confirmation.
 
