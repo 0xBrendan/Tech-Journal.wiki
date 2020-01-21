@@ -4,5 +4,5 @@ This week we configured a small networked environment consisting of four individ
 ## Research topics:
 
 ### [pfsense OS](https://github.com/0xBrendan/Tech-Journal/wiki/pfsense-OS)
-### [Managing ADDS remotely](https://github.com/0xBrendan/Tech-Journal/wiki/Remote_ADDS)
-### [123](https://github.com/0xBrendan/Tech-Journal/wiki/123)
+### [Minimal AD](https://github.com/0xBrendan/Tech-Journal/wiki/Minimal_AD_Users)
+### [Minimal DNS](https://github.com/0xBrendan/Tech-Journal/wiki/Minimal_DNS)
