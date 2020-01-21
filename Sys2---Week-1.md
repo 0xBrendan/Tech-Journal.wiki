@@ -3,6 +3,6 @@ This week we configured a small networked environment consisting of four individ
 
 ## Research topics:
 
-### [pfsense OS](hold)
+### [pfsense OS](https://github.com/0xBrendan/Tech-Journal/wiki/pfsense-OS)
 ### 
 ### 
