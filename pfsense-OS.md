@@ -1,1 +1,3 @@
-123123123
+One thing I wanted to learn more about was the operating system pfsense was running on top of. common packages and package managers weren't available and I wanted to better understand the system beyond it's sconfig-esque commandline interface.
+
+My research revealed to me that pfsense was built on top of FreeBSD. This makes sense as to why I had more trouble navigating the operating system and was unfamiliar with it's interface
