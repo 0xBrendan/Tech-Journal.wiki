@@ -2,7 +2,7 @@
 ## Course Journal
 * [[SEC335]]
 
-* [[SYS265]]
+* [SYS265]
 
 ***
 
