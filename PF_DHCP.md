@@ -1,0 +1,3 @@
+During this lab, I decided to set up DHCP on the windows CORE server. For the purpose of maintaining my knowledge I'd like to make sure I know how to do so on a pfsense system as well should I need to do so in the future.
+
+After doing a little research, it is extremely simple to set up and my memory of doing so in the past returned to me. To do so, the process involves first choosing "assign interface IP addresses" from the console interface. Once the LAN interface has been configured, you will be prompted to turn on and configure DHCP for this interface. Set the range of addresses that will be assignable, then the subnet mask that should be used, and that is all that is needed.
