@@ -18,3 +18,7 @@ In this case we are using applecider
 -v2c : specifies the protocol version to use ( 1 | 2c | 3 ) Overrides the defVersion token in the snmp.conf
 
 Object Identifiers: web01-brendan (host) system (system information)
+
+Further reading:
+[SNMP, MIB, & OID](https://www.es.paessler.com/info/snmp_mibs_and_oids_an_overview?utm_source=google&utm_medium=cpc&utm_campaign=SWE_EN_DSA_Urls_path:2_&utm_adgroup=/info/snmp_mibs_and_oids_an_overview&utm_adnum=expdsa_en_03&utm_campaignid=1014242114&utm_adgroupid=49780902437&utm_targetid=dsa-381971869151&utm_customerid=205-432-5021&utm_location=1012443&gclid=EAIaIQobChMI59ni4t-p5wIVHMayCh1fSA0gEAAYASAAEgIz6vD_BwE)
+[Flags](https://man.cx/snmpcmd)
