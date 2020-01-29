@@ -6,8 +6,11 @@ Command I used in the lab:
 snmpwalk -Os -c applecider -v2c web01-brendan system
 
 -Os : Display the MIB object name (plus any instance or other subidentifiers) 
+
 MIB stands for Management Information Base and is a collection of information organized hierarchically
+
 ex: sysUpTime.0 = Timeticks: (14096763) 1 day, 15:09:27.63
+
 
 -c : set the community string
 In this case we are using applecider
